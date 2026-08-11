@@ -1,3 +1,5 @@
+
+
 Awesome JS Books [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 ====
 * [Books](#books)
@@ -101,7 +103,7 @@ Design patterns are conventional solutions to common tasks. Using good design pa
 Resources
 ====
 
-### [will be add soon](https://webia.io/topic/golang-learning-resources)
+### Coming Soon
 
 Contributing
 ====
